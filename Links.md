@@ -23,13 +23,14 @@
 
 ### Practices
 
-- Jupyter Project
-- Data Carpentry
-- Julia Language
-- NumPy
-- Dask & Numba
-- R Consortium
-- NAS Data Science
+- [Jupyter Project](http://jupyter.org/index.html)
+- [Data Carpentry](http://www.datacarpentry.org/)
+- [Julia Language](https://julialang.org/)
+- [NumPy](http://www.numpy.org/)
+- [Dask](http://dask.pydata.org/en/latest/) & [Numba](http://numba.pydata.org/) ([Press release](https://www.continuum.io/blog/developer-blog/gordon-and-betty-moore-foundation-grant-numba-and-dask))
+- [R Consortium](https://www.r-consortium.org/)
+- [NAS](http://www.nationalacademies.org/) Data Science Education Roundtables
+- [NumFOCUS](http://numfocus.org) Diversity
 
 ### Landscape
 
