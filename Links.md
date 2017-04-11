@@ -25,6 +25,8 @@
 
 - [Jupyter Project](http://jupyter.org/index.html)
 - [Data Carpentry](http://www.datacarpentry.org/)
+  - [Press release announcing Moore funding](http://www.datacarpentry.org/blog/moore/)
+  - [Data Carpentry blog](http://www.datacarpentry.org/blog)
   - [Online annual progress report](http://www.datacarpentry.org/blog/moore-report/)
   - [Current list of lessons](http://www.datacarpentry.org/lessons/)
   - [Upcoming workshops](http://www.datacarpentry.org/workshops-upcoming/)
