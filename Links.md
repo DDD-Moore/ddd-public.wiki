@@ -23,6 +23,17 @@
 
 ### Practices
 
+- [Julia Language](https://julialang.org/)
+  - [Publications about the Julia language, library, packages, etc.](https://julialang.org/publications/)
+  - [Julia in the news](https://juliacomputing.com/press/)
+  - [Press releases from Julia Computing](https://juliacomputing.com/press/releases.html)
+  - [Julia blog posts](https://julialang.org/blog/)
+- [NumPy](http://www.numpy.org/)
+  - [NumPy information page on BIDS website](https://bids.berkeley.edu/research/numpy)
+- [Dask](http://dask.pydata.org/en/latest/) & [Numba](http://numba.pydata.org/) ([Press release](https://www.continuum.io/blog/developer-blog/gordon-and-betty-moore-foundation-grant-numba-and-dask))
+- [R Consortium](https://www.r-consortium.org/)
+  - [Press release announcing funding](https://www.r-consortium.org/category/announcement)
+  - [1st Quarter 2017 grants chosen by R Consortium](https://www.r-consortium.org/blog/2017/04/03/q1-2017-isc-grants)
 - [Jupyter Project website](http://jupyter.org/index.html)
   - [Press release from moore.org on funding](https://www.moore.org/article-detail?newsUrlName=$6m-for-uc-berkeley-and-cal-poly-to-expand-and-enhance-open-source-software-for-scientific-computing-and-data-science)
   - [Project Jupyter newsletter](https://newsletter.jupyter.org/)
@@ -38,17 +49,6 @@
   - [Current list of lessons](http://www.datacarpentry.org/lessons/)
   - [Upcoming workshops](http://www.datacarpentry.org/workshops-upcoming/)
   - [Data Carpentry organization on GitHub](https://github.com/datacarpentry)
-- [Julia Language](https://julialang.org/)
-  - [Publications about the Julia language, library, packages, etc.](https://julialang.org/publications/)
-  - [Julia in the news](https://juliacomputing.com/press/)
-  - [Press releases from Julia Computing](https://juliacomputing.com/press/releases.html)
-  - [Julia blog posts](https://julialang.org/blog/)
-- [NumPy](http://www.numpy.org/)
-  - [NumPy information page on BIDS website](https://bids.berkeley.edu/research/numpy)
-- [Dask](http://dask.pydata.org/en/latest/) & [Numba](http://numba.pydata.org/) ([Press release](https://www.continuum.io/blog/developer-blog/gordon-and-betty-moore-foundation-grant-numba-and-dask))
-- [R Consortium](https://www.r-consortium.org/)
-  - [Press release announcing funding](https://www.r-consortium.org/category/announcement)
-  - [1st Quarter 2017 grants chosen by R Consortium](https://www.r-consortium.org/blog/2017/04/03/q1-2017-isc-grants)
 - [NAS](http://www.nationalacademies.org/) Data Science Education Roundtables
 - [NumFOCUS](http://numfocus.org) Diversity
 
