@@ -34,6 +34,8 @@
   - [NumPy information page on BIDS website](https://bids.berkeley.edu/research/numpy)
 - [Dask](http://dask.pydata.org/en/latest/) & [Numba](http://numba.pydata.org/) ([Press release](https://www.continuum.io/blog/developer-blog/gordon-and-betty-moore-foundation-grant-numba-and-dask))
 - [R Consortium](https://www.r-consortium.org/)
+  - [Press release announcing funding](https://www.r-consortium.org/category/announcement)
+  - [1st Quarter 2017 grants chosen by R Consortium](https://www.r-consortium.org/blog/2017/04/03/q1-2017-isc-grants)
 - [NAS](http://www.nationalacademies.org/) Data Science Education Roundtables
 - [NumFOCUS](http://numfocus.org) Diversity
 
