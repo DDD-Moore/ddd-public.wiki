@@ -31,6 +31,7 @@
   - [Press releases from Julia Computing](https://juliacomputing.com/press/releases.html)
   - [Julia blog posts](https://julialang.org/blog/)
 - [NumPy](http://www.numpy.org/)
+  - [NumPy information page on BIDS website](https://bids.berkeley.edu/research/numpy)
 - [Dask](http://dask.pydata.org/en/latest/) & [Numba](http://numba.pydata.org/) ([Press release](https://www.continuum.io/blog/developer-blog/gordon-and-betty-moore-foundation-grant-numba-and-dask))
 - [R Consortium](https://www.r-consortium.org/)
 - [NAS](http://www.nationalacademies.org/) Data Science Education Roundtables
