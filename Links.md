@@ -25,6 +25,10 @@
 
 - [Jupyter Project](http://jupyter.org/index.html)
 - [Data Carpentry](http://www.datacarpentry.org/)
+  - [Online annual progress report](http://www.datacarpentry.org/blog/moore-report/)
+  - [Current list of lessons](http://www.datacarpentry.org/lessons/)
+  - [Upcoming workshops](http://www.datacarpentry.org/workshops-upcoming/)
+  - [Data Carpentry organization on GitHub](https://github.com/datacarpentry)
 - [Julia Language](https://julialang.org/)
   - [Publications about the Julia language, library, packages, etc.](https://julialang.org/publications/)
   - [Julia in the news](https://juliacomputing.com/press/)
