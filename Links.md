@@ -24,16 +24,12 @@
 ### Practices
 
 - [Jupyter Project website](http://jupyter.org/index.html)
+  - [Press release from moore.org on funding](https://www.moore.org/article-detail?newsUrlName=$6m-for-uc-berkeley-and-cal-poly-to-expand-and-enhance-open-source-software-for-scientific-computing-and-data-science)
   - [Project Jupyter newsletter](https://newsletter.jupyter.org/)
   - [Jupyter blog](https://blog.jupyter.org/)
   - [Announcement on Jupyer Notebook 5.0 release](https://blog.jupyter.org/2017/04/04/jupyter-notebook-5-0/) 
   - [Dynamic map of Jupyter contributors](https://github.com/getorg/getorg/blob/master/examples/orgmap/mapping_multiple_organizations.ipynb)
   - [Jupyter documentation](https://jupyter.readthedocs.io/en/latest/index.html)
-  - Blog posts on JupyterLab: 
-    - [Techatbloomberg](https://www.techatbloomberg.com/blog/inside‐the‐collaboration‐that‐built‐the‐open‐sourcejupyterlab‐
-project/)
-    - [Jupyter blog](http://blog.jupyter.org/2016/07/14/jupyter‐lab‐alpha/)
-    - [thezeproject](https://thezproject.wordpress.com/2016/07/15/jupyterlab‐first‐review/)
   - [Jupyter on GitHub](https://github.com/jupyter/help)
 - [Data Carpentry](http://www.datacarpentry.org/)
   - [Press release announcing Moore funding](http://www.datacarpentry.org/blog/moore/)
