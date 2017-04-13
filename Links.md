@@ -17,8 +17,22 @@
 
 ### People
 
-- [Investigators on moore.org (scroll down page)](https://www.moore.org/initiative-additional-info?initiativeId=data-driven-discovery)
-- their websites
+* [Investigators on moore.org (scroll down page)](https://www.moore.org/initiative-additional-info?initiativeId=data-driven-discovery)
+* Websites
+  * [Joshua Bloom](http://joshbloom.wix.com/homepage)
+  * [Titus Brown](http://ged.msu.edu/)
+  * [Casey Greene](http://www.greenelab.com/)
+  * [Jeff Heer](http://idl.cs.washington.edu)
+  * [Carl Kingsford](http://cs.cmu.edu/~ckingsf)
+  * [Laurel Larsen](http://www.esdlberkeley.com/)
+  * [Chris R&eacute;](https://profiles.stanford.edu/christopher-re)
+  * [Kim Reynolds](http://systems.swmed.edu/krlab/Reynolds_Lab.html)
+  * [Amit Singer](https://web.math.princeton.edu/~amits/)
+  * [Matthew Stephens](http://stephenslab.uchicago.edu)
+  * [Blair Sullivan](http://www.csc.ncsu.edu/faculty/bdsullivan/)
+  * [Matthew Turk](https://www.cs.ucsb.edu/~mturk/)
+  * [Laura Waller](http://laurawaller.com)
+  * [Ethan White](http://whitelab.weecology.org/)
 - list of outputs
 
 ### Practices
