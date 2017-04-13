@@ -70,4 +70,4 @@
 
 - Funders
 - Industry
-- Academic programs
+- [Academic programs](/landscape)
