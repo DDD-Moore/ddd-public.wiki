@@ -70,4 +70,4 @@
 
 - Funders
 - Industry
-- [Academic programs](/landscape)
+- [Academic programs](https://github.com/DDD-Moore/ddd-public/wiki/Landscape#academic-programscenters)
