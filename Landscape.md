@@ -14,8 +14,6 @@
 |	Rensselaer Polytechnic Institute	|	[	IDEA: Rensselaer Institute for Data Exploration and Appliations	](	http://idea.rpi.edu/	)	|
 |	Stanford University	|	[	SDSI: Stanford Data Science Initiative	](	https://sdsi.stanford.edu/	)	|
 |	University of Michigan-Ann Arbor	|	[	MIDAS: Michigan Institute for Data Science	](	http://midas.umich.edu/	)	|
-
-
 |	University of California-Davis	|	[	Data Science Initiative	](	http://datascience.ucdavis.edu/	)	|
 |	University of California-Irvine	|	[	Data Science Initiative	](	http://datascience.uci.edu/about/	)	|
 |	University of California-Santa Cruz	|	[	Data, Discovery, and Decisions (D3) Center	](	http://news.ucsc.edu/2015/05/data-science-center.html	)	|
