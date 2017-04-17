@@ -68,6 +68,6 @@
 
 ### Landscape
 
-- Funders
-- Industry
+- [Funders](https://github.com/DDD-Moore/ddd-public/wiki/Landscape#relevant-fundersfunding)
 - [Academic programs](https://github.com/DDD-Moore/ddd-public/wiki/Landscape#academic-programscenters)
+- [Industry](https://github.com/DDD-Moore/ddd-public/wiki/Landscape#industry-efforts)
