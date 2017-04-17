@@ -1,6 +1,6 @@
 ## Relevant funders/funding
 
-## Academic Programs/Centers
+## Academic Programs & Centers
 
 |Institution|Description/Title|
 |:-------|:-------|
@@ -25,3 +25,30 @@
 
 ## Industry efforts 
 
+- Google
+  - [Research areas](https://research.google.com/pubs/papers.html) 
+  - [Outreach to faculty and students](https://research.google.com/research-outreach.html#/research-outreach)
+- Microsoft Research
+  - [Research areas](https://www.microsoft.com/en-us/research/)
+  - [Academic programs](https://www.microsoft.com/en-us/research/academic-programs/)
+- Facebook Research
+  - [Research areas](https://research.fb.com/research-areas/)
+  - [Academic programs](https://research.fb.com/programs/)
+- IBM
+  - [Research areas](http://research.ibm.com/#)
+  - [University research and collaboration](http://www.research.ibm.com/university/index.shtml)
+- Intel
+  - [Research centers](http://www.intel.com/content/www/us/en/education/highered/research-centers.html)
+  - NSF Partnerships
+    - [Visual and Experimental Computing](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505085)
+    - [Cyber-Physical Systems, Security and Privacy](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505047)
+- Adobe
+  - [Research areas](https://research.adobe.com/projects/)
+  - [Academic programs](https://research.adobe.com/programs/)
+- Qualcomm
+  - [Research areas](https://www.qualcomm.com/invention/research/research-areas)
+  - [University relations](https://www.qualcomm.com/invention/research/university-relations)
+- Samsung
+  - [Research areas](http://www.sisa.samsung.com/research/)
+  - [University partnerships](http://www.sisa.samsung.com/partnerships/university/)
+- [Bloomberg labs](https://www.bloomberglabs.com/)
