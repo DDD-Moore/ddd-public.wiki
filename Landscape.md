@@ -7,7 +7,6 @@
 |	NSF  (CISE)	|	[	Big Data Regional Innovation Hubs (BD Hubs)	](	https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505185&org=CISE&sel_org=CISE&from=fund	)|
 |	NSF  (CISE)	|	[	Big Data Regional Innovation Hubs: Establishing Spokes to Advance Big Data Applications (BD Spokes)	](	https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505264&org=CISE&from=home	)|
 |	NSF 	|	[	Critical Techniques, Technologies and Methodologies for Advancing Foundations and Applications of Big Data Sciences and Engineering (BIGDATA)	](	https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504767&org=CISE&from=home	)|
-|	NSF 	|	[	Critical Techniques, Technologies and Methodologies for Advancing Foundations and Applications of Big Data Sciences and Engineering (BIGDATA)	](	https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504767&org=CISE&from=home	)|
 |	DOE	|	[	Advanced Scientific Computing Research (ACSR)	](	https://science.energy.gov/ascr/	)|
 |	Sloan Foundation	|	[	Data & Computational Research	](	https://sloan.org/programs/digital-technology/data-and-computational-research#grants	)|
 |	DARPA	|	[	Information Innovation Office (I2O)	](	http://www.darpa.mil/about-us/offices/i2o#OfficeProgramsList	)|
